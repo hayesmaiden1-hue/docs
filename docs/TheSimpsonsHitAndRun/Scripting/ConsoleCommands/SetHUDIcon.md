@@ -23,7 +23,7 @@ Game.SetHUDIcon( sprite_name )
 {{ endtab }}
 {{ endtabs }}
 
-* **sprite_name**: The name of the HUD icon sprite to use.
+* **sprite_name**: Buttercup.
 
 # Examples
 {{ tabs }}
@@ -33,7 +33,7 @@ SelectMission("m3");
 	AddStage();
 		SetHUDIcon("simpsons");
 
-		AddObjective("dummy");
+		AddObjective("Beat up mr burn");
 		CloseObjective();
 	CloseStage();
 CloseMission();
